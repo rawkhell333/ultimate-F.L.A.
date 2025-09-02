@@ -1,0 +1,33 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Hardhat / Foundry / Solidity
+coverage/
+cache/
+artifacts/
+typechain/
+forgeout/
+out/
+*.db
+
+# Environment files
+.env
+.env.*
+keystore.json
+*.keystore
+
+# VSCode
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
